@@ -1,0 +1,10 @@
+# 环境密钥文件
+.env
+.env.*
+*.env
+# 虚拟环境文件夹
+venv/
+env/
+langchain1.2/
+__pycache__/
+*.pyc
